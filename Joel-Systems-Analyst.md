@@ -1,1 +1,1 @@
-j
+My role in the team project will be to plan the elements of the team's design. I will be responsible for creating use case diagrams these diagrams will help us identify what our system needs to be able to do.
