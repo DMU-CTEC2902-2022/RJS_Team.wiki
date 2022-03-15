@@ -1,4 +1,6 @@
-**Project Brief**
+Richard Ezewulu
+
+**Role**
 
 I am going to be making a website/web application for a college. I will make sure that my website will display all the different courses that can be taken in the college allowing users to select them and show information such as the module codes and titles, staff members for each module will be included. Once users are on the website, they will also be able to register for different courses and multiple adverts will be displayed around the page.
 
