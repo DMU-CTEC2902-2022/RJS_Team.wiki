@@ -18,8 +18,6 @@ I am going to be making a website/web application for a college. I will make sur
 * Implement any ideas given to me by the system analyst and resolve issues.
 * User object-orientated principles such as encapsulation, inheritance, and perhaps polymorphism.
 
-**Prototype System**
-
 **Weekly Progress**
 
 * Week 1 - Started setting up ASP.NET MVC Project
