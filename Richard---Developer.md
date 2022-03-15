@@ -25,3 +25,4 @@ I am going to be making a website/web application for a college. I will make sur
 * Week 1 - Started setting up ASP.NET MVC Project
 * Week 2 - Working on controllers and how testing can be carried out
 * Week 3 – Started working on MVC models
+* Week 4 - Working on MVC Views
