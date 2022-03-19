@@ -4,6 +4,7 @@ Our team will create a web application in visual studio using asp. We are creati
 My Role: My role in the team project will be to plan the elements of the team's design. I will be responsible for creating use case diagrams these diagrams will help us identify what our system needs to be able to do.
 
 Responsibilities:
+
 Use Case Diagram
 
 UML Diagram
