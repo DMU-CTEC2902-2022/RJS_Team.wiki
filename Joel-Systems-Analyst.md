@@ -7,7 +7,7 @@ My role in the team project will be to plan the elements of the team's design. I
 
 Responsibilities:
 
-I'm responsible both for analysing, modelling, designing the system
-In charge of keeping the project information in GitHub neat and tidy.
-Use Case Diagram
-UML Diagram
+* I'm responsible both for analysing, modelling and designing the system
+* In charge of keeping the project information in GitHub neat and tidy.
+* Use Case Diagram
+* UML Diagram
