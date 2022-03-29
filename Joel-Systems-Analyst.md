@@ -4,6 +4,8 @@ Our team will create a web application in visual studio using asp. We are creati
 Role:
 
 My role in the team project will be to plan the elements of the team's design. I will be responsible for creating use case diagrams these diagrams will help us identify what our system needs to be able to do.
+
+
 Requirement Spec:
 
 The client wants us to create a website for their college. They want the website to allow users to display information about the college and browse through their available courses, like other college websites. They also want to be able to place multiple adverts on each page of the website.
