@@ -7,8 +7,9 @@ The developer will need documentation such as the requirements specification and
 **My Tasks:**
 
 The tasks that I'm doing for this project are:
-* Create Requirement Spec
-* Create Test Plan
+* Create Requirement Spec - Finished on 20/03/2022
+* Create Test Plan - Finished on 21/03/2022
+* Create Class Diagram
 * Keep the GitHub pages tidy
 
 
@@ -25,3 +26,5 @@ When a user wants to register for a course, there should be an option on the pag
 Down below is the test plan for the college website. We will use this to test the different functions of the website. 
 
 ![Test Plan Image](https://user-images.githubusercontent.com/101325796/159518348-c139b6a8-f928-418a-8373-90b59b346db1.png)
+
+**Class Diagram:**
