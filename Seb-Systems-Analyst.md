@@ -28,3 +28,8 @@ Down below is the test plan for the college website. We will use this to test th
 ![Test Plan Image](https://user-images.githubusercontent.com/101325796/159518348-c139b6a8-f928-418a-8373-90b59b346db1.png)
 
 **Class Diagram:**
+
+The image below shows the Class Diagram for the college website.
+
+![Class Diagram](https://user-images.githubusercontent.com/101325796/161995228-ffc0a1ae-26d8-4d53-b817-628191cb9bb7.png)
+
