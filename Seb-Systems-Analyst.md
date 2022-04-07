@@ -9,7 +9,7 @@ The developer will need documentation such as the requirements specification and
 The tasks that I'm doing for this project are:
 * Create Requirement Spec - Finished on 20/03/2022
 * Create Test Plan - Finished on 21/03/2022
-* Create Class Diagram
+* Create Class Diagram - Finished on 06/04/2022
 * Keep the GitHub pages tidy
 
 
@@ -29,7 +29,7 @@ Down below is the test plan for the college website. We will use this to test th
 
 **Class Diagram:**
 
-The image below shows the Class Diagram for the college website.
+The image below shows the Class Diagram for the college website. It shows how the structure of the system will work.
 
-![Class Diagram](https://user-images.githubusercontent.com/101325796/161995228-ffc0a1ae-26d8-4d53-b817-628191cb9bb7.png)
+![Class Diagram V2](https://user-images.githubusercontent.com/101325796/162152664-a57dda55-57b7-4f94-a70e-4e85444e1281.png)
 
