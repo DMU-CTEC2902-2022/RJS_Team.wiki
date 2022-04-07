@@ -31,5 +31,4 @@ Down below is the test plan for the college website. We will use this to test th
 
 The image below shows the Class Diagram for the college website. It shows how the structure of the system will work.
 
-![Class Diagram V2](https://user-images.githubusercontent.com/101325796/162152664-a57dda55-57b7-4f94-a70e-4e85444e1281.png)
-
+![Class Diagram V3](https://user-images.githubusercontent.com/101325796/162159177-eb4f1e7e-44b4-4f57-a732-2d33d68d49bf.png)
