@@ -26,3 +26,4 @@ I am going to be making a website/web application for a college. I will make sur
 * Week 4 - Working on MVC Views
 * Week 5 - Started designing views using bootstrap
 * Week 6 - Working on data migrations
+* Week 7 - Finishing up and cleaning code
