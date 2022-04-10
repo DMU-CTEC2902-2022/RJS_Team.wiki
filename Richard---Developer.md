@@ -24,3 +24,5 @@ I am going to be making a website/web application for a college. I will make sur
 * Week 2 - Working on controllers and how testing can be carried out
 * Week 3 – Started working on MVC models
 * Week 4 - Working on MVC Views
+* Week 5 - Started designing views using bootstrap
+* Week 6 - Working on data migrations
