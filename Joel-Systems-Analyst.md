@@ -20,3 +20,10 @@ Responsibilities:
 * In charge of keeping the project information in GitHub neat and tidy.
 * Use Case Diagram
 * Requirement Spec
+
+
+
+![cll](https://user-images.githubusercontent.com/98599662/163072033-642f162d-757e-42a9-a54a-e21603c6e00d.png)
+
+
+
