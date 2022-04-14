@@ -10,8 +10,8 @@ The tasks that I'm doing for this project are:
 * Create Requirement Spec - Finished on 20/03/2022
 * Create Test Plan - Finished on 21/03/2022
 * Create Class Diagram - Finished on 06/04/2022
-* Keep the GitHub pages tidy
-
+* Test the website using the Test Plan - Finished on 13/04/2022
+* Keep the GitHub pages tidy - Finished on 14/04/2022
 
 **Requirement Spec:**
 
@@ -21,14 +21,21 @@ When a user has selected a course, they want the website to show information abo
 
 When a user wants to register for a course, there should be an option on the page that allows to insert their details and register for the course.
 
-**Test Plan:**
+**Test Plan Template:**
 
 Down below is the test plan for the college website. We will use this to test the different functions of the website. 
 
-![Test Plan Image](https://user-images.githubusercontent.com/101325796/159518348-c139b6a8-f928-418a-8373-90b59b346db1.png)
+![Test Plan Image V2](https://user-images.githubusercontent.com/101325796/163407250-7afc3ee2-7d23-41ac-9475-9cb16869bcbb.png)
 
 **Class Diagram:**
 
 The image below shows the Class Diagram for the college website. It shows how the structure of the system will work.
 
-![Class Diagram V3](https://user-images.githubusercontent.com/101325796/162159177-eb4f1e7e-44b4-4f57-a732-2d33d68d49bf.png)
+![Class Diagram V2](https://user-images.githubusercontent.com/101325796/163407377-9f9df621-811e-49b1-9d84-5c503a92d291.png)
+
+**Testing the website:**
+
+I have tested the functions of the website using the test plan template. The image below shows the results of the tests and they show that the website works as intended.
+
+![Test Plan Final Image](https://user-images.githubusercontent.com/101325796/163408592-2ce268d8-bb1a-4c8f-8eb0-1ae1b4aacf37.png)
+
